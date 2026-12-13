@@ -1,3 +1,28 @@
+
+# MOVED to https://github.com/Stationeers-ic/vscode-ic10
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Stationeers ic10
 ## Change log
   - [10.10.29] BIG Debubget FIX
